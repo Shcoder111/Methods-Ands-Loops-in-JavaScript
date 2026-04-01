@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Methods and loops</title>
+</head>
+<body>
+        <h1>JavaScript for Loop</h1>
+    <p id="loop"></p>
+    <Script>
+        var Cubes = ["1x1", "2x2", "3x3", "4x4", "5x5", "6x6", "7x7", "8x8", "9x9", "10x10"];
+        var text = "";
+        var i;
+        for (i = 0; i < Cubes.length; i++) {
+            text += Cubes[9] + "<br>";
+            }
+    document.getElementById("loop").innerHTML = text;
+    </Script>
+     <h2>JavaScript Strings</h2>
+    <p>Basic Methods</p>
+
+
+    <Script>
+        var str = "ShCoDeR_123"
+        document.write(str.toUpperCase());
+        document.write("<br>");
+        document.write(str.toLowerCase());
+        document.write("<br>");
+        document.write(str.tostartsWith('s'));
+        document.write("<br>");
+
+        var str1 = "I learnt about Methods"
+        var patt = new RegExp("about");
+        var res = patt.test(str);
+        document.write(res);
+
+
+  </Script>
+</body>
+</html>
